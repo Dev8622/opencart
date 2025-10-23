@@ -1,0 +1,30 @@
+# Ignore all log files
+**/logs/
+**/log/
+*.log
+*_log
+
+# Ignore temporary files or directories
+**/tmp/
+**/temp/
+
+# Ignore cache directories anywhere in the project
+**/cache/
+**/_cache/
+
+# Other files to ignore
+sftp-config.json
+.sql/
+.vscode/
+login-log/
+/global.config.php
+
+serviceteam/spareparts/images/
+shop/admin/view/image/
+shop/classified/images/
+shop/download/
+shop/image/
+shop/download/
+shop/system/cache/
+shop/system/_cache/
+shop/vqmod/vqcache
